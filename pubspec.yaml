@@ -1,0 +1,48 @@
+name: sport_tracker
+description: GPS Sport Tracker with voice announcements
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # GPS & Location
+  geolocator: ^12.0.0
+  location: ^7.0.0
+
+  # Text-to-Speech (hlasové oznámenia)
+  flutter_tts: ^4.0.0
+
+  # Permissions
+  permission_handler: ^11.3.0
+
+  # State management
+  provider: ^6.1.2
+
+  # UI
+  cupertino_icons: ^1.0.6
+  fl_chart: ^0.68.0
+
+  # Background service
+  flutter_background_service: ^5.0.5
+
+  # Local notifications
+  flutter_local_notifications: ^17.2.2
+
+  # Storage
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
